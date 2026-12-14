@@ -513,6 +513,8 @@
         .pub-authors { font-size: 0.88rem; color: var(--text-secondary); margin: 0; }
         .pub-authors .me { color: var(--text); font-weight: 700; }
 
+        .article h3.sub { color: var(--primary); margin: 2.25rem 0 0.75rem; }
+
         /* ── Demo Videos ── */
         .video-block { margin: 2rem 0; }
         .video-block video {
@@ -639,7 +641,7 @@
             <li><a href="#problem">Problem</a></li>
             <li><a href="#approach">Approach</a></li>
             <li><a href="#results">Results</a></li>
-            <li><a href="#defense">Defense</a></li>
+            <li><a href="#defense">Defence</a></li>
             <li><a href="#temporal">Phase II</a></li>
             <li><a href="#demo">Demo</a></li>
             <li><a href="#flip">FLiP</a></li>
@@ -666,7 +668,11 @@
         <div class="hero-actions">
             <a href="https://github.com/ubaidazam/PICASO" class="btn btn-primary" target="_blank">
                 <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
-                View on GitHub
+                Phase I on GitHub
+            </a>
+            <a href="https://github.com/ubaidazam/PICASO-II" class="btn btn-primary" target="_blank">
+                <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+                Phase II on GitHub
             </a>
             <a href="#approach" class="btn btn-outline">Read the Science</a>
         </div>
@@ -718,7 +724,7 @@
     </div>
 
     <p>
-        <strong>PICASO (Probabilistic Conceptual Spaces Sensemaking under Uncertainty)</strong> operationalises Peter G&auml;rdenfor's Conceptual Space theory as an end-to-end differentiable probabilistic embedding model. At its core, the PROCS engine replaces every point embedding with a diagonal multivariate Gaussian, where the mean encodes the most likely concept position and the variance explicitly encodes uncertainty from vagueness, noise, and conflicting data.
+        <strong>PICASO (Probabilistic Conceptual Spaces Sensemaking under Uncertainty)</strong> operationalises Peter G&auml;rdenfors's Conceptual Space theory as an end-to-end differentiable probabilistic embedding model. At its core, the PROCS engine replaces every point embedding with a diagonal multivariate Gaussian, where the mean encodes the most likely concept position and the variance explicitly encodes uncertainty from vagueness, noise, and conflicting data.
     </p>
 
     <!-- SVG: Conceptual illustration of point vs distribution -->
@@ -940,9 +946,6 @@
             <text x="82" y="100" text-anchor="end" font-size="10" fill="#94a3b8">50%</text>
             <line x1="90" y1="60" x2="680" y2="60" stroke="#f1f5f9" stroke-width="1"/>
             <text x="82" y="64" text-anchor="end" font-size="10" fill="#94a3b8">60%</text>
-            <!-- Average line at 33.9% => y = 280 - 33.9*3.667 = 280 - 124.3 = 155.7 -->
-            <line x1="90" y1="155.7" x2="680" y2="155.7" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6,4"/>
-            <text x="684" y="159" font-size="10" fill="#94a3b8">avg 33.9%</text>
             <!-- Bars: each bar 48px wide, gap ~8px, starting at x=105 -->
             <!-- 59.1% => h=216.8, y=280-216.8=63.2 -->
             <rect x="105" y="63.2" width="48" height="216.8" rx="4" fill="#10b981" opacity="0.85"/>
@@ -997,7 +1000,7 @@
             <!-- X-axis label -->
             <text x="390" y="314" text-anchor="middle" font-size="11" fill="#64748b">Uncertainty Bin (1 = most confident, 10 = least confident)</text>
         </svg>
-        <div class="figure-caption">Lower-uncertainty bins consistently achieve higher accuracy. When PICASO says it is confident, it is correct far more often, enabling risk-aware filtering for high-stakes decisions.</div>
+        <div class="figure-caption">Accuracy falls as the model's uncertainty grows: the most confident tenth of predictions is correct 59.1% of the time, the least confident tenth 29.2%. When PICASO says it is confident, it is correct far more often, enabling risk-aware filtering for high-stakes decisions.</div>
     </div>
     </section>
 
@@ -1038,7 +1041,7 @@
     </div>
 
     <p class="reveal">
-        On this challenging, sparse domain (average 3.3 relations per entity), the uncertainty estimates enable <strong>selective prediction</strong>: by stratifying predictions into confidence tiers, decision-makers can act on confident predictions and defer uncertain ones for human review.
+        On this challenging, sparse domain (about 2 relations per entity), the uncertainty estimates enable <strong>selective prediction</strong>: the model's own uncertainty tells a decision-maker which predictions to defer for human review.
     </p>
 
     <!-- Defence selective prediction bars -->
@@ -1047,12 +1050,6 @@
             <div class="bar-label">High Confidence</div>
             <div class="bar-track">
                 <div class="bar-fill" style="width:75%;background:linear-gradient(90deg,#10b981,#059669);">45.1% Hits@1</div>
-            </div>
-        </div>
-        <div class="bar-row">
-            <div class="bar-label">Medium Confidence</div>
-            <div class="bar-track">
-                <div class="bar-fill" style="width:87%;background:linear-gradient(90deg,#f59e0b,#d97706);">52.4% Hits@1</div>
             </div>
         </div>
         <div class="bar-row">
@@ -1066,7 +1063,7 @@
     <div class="callout reveal">
         <div class="callout-title">Why This Matters for Decision-Makers</div>
         <p>
-            High-confidence predictions achieve <strong>45.1% Hits@1</strong> while low-confidence predictions drop to <strong>26.3%</strong>. This 18.8 percentage-point gap means a decision-maker can selectively trust the model's confident outputs and route uncertain predictions to human analysts, a capability no deterministic baseline can offer natively. In high-stakes environments, knowing <em>when not to trust the model</em> is as valuable as the predictions themselves.
+            The most confident quarter of predictions achieves <strong>45.1% Hits@1</strong>, while the least confident quarter drops to <strong>26.3%</strong>. This 18.8 percentage-point gap means a decision-maker can route the uncertain predictions to human analysts before acting on them, a capability no deterministic baseline can offer natively. In high-stakes environments, knowing <em>when not to trust the model</em> is as valuable as the predictions themselves.
         </p>
     </div>
     </section>
@@ -1077,8 +1074,14 @@
         <div class="icon">
             <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
         </div>
-        <h2>Phase II: When Knowledge Goes Stale</h2>
+        <h2>Phase II: Ageing, Conflicting and New Facts</h2>
     </div>
+
+    <p>
+        Phase II takes PICASO's probability clouds into three situations an analyst meets every day: a fact that has not been confirmed for months, two sources that disagree, and an entity that has only just appeared. In each case the model keeps a calibrated belief, and all three are released together as an open-source Python package, <a href="https://pypi.org/project/pypicaso2/" target="_blank"><code>pypicaso2</code></a>. The code, with a notebook for each of the three, is on GitHub at <a href="https://github.com/ubaidazam/PICASO-II" target="_blank">ubaidazam/PICASO-II</a>.
+    </p>
+
+    <h3 class="sub reveal">Facts age</h3>
 
     <p>
         A fact is only as good as the last time someone confirmed it. A sighting from this morning and a sighting from a year ago are not the same evidence, yet a knowledge graph normally treats them identically. So does the confidence it reports. A system that is equally sure about year-old intelligence is confidently wrong at exactly the moment that matters.
@@ -1088,9 +1091,146 @@
         PICASO Phase II extends the conceptual space through time. An entity's probability cloud no longer stays fixed: <strong>it widens as the evidence behind it ages</strong>. Crucially, each kind of relationship learns its own rate of widening from the data alone. Some facts never expire, such as where someone was born or what a vehicle is a type of, and their clouds stay sharp indefinitely. Others, such as a current location or a present alliance, go stale within weeks and blur accordingly. Nothing tells the model which is which; it works it out.
     </p>
 
+    <!-- SVG: clouds widening at different rates -->
+    <div class="figure reveal">
+        <svg viewBox="0 0 700 240" xmlns="http://www.w3.org/2000/svg" style="max-width:700px;">
+            <rect x="0" y="0" width="700" height="240" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="350" y="30" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Each relation ages at its own learned rate</text>
+            <!-- Row labels -->
+            <text x="30" y="86" font-size="12" font-weight="700" fill="#dc2626">Current location</text>
+            <text x="30" y="102" font-size="11" fill="#64748b">e.g. stationed at</text>
+            <text x="30" y="160" font-size="12" font-weight="700" fill="#2563eb">Lasting facts</text>
+            <text x="30" y="176" font-size="11" fill="#64748b">e.g. part of, equipped with</text>
+            <!-- Row 1: location clouds widen quickly -->
+            <ellipse cx="250" cy="90" rx="12" ry="9" fill="rgba(239,68,68,0.15)" stroke="#ef4444" stroke-width="1.5"/>
+            <circle cx="250" cy="90" r="3" fill="#ef4444"/>
+            <ellipse cx="360" cy="90" rx="22" ry="16" fill="rgba(239,68,68,0.12)" stroke="#ef4444" stroke-width="1.5"/>
+            <circle cx="360" cy="90" r="3" fill="#ef4444"/>
+            <ellipse cx="475" cy="90" rx="34" ry="24" fill="rgba(239,68,68,0.1)" stroke="#ef4444" stroke-width="1.5"/>
+            <circle cx="475" cy="90" r="3" fill="#ef4444"/>
+            <ellipse cx="605" cy="90" rx="48" ry="32" fill="rgba(239,68,68,0.08)" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <circle cx="605" cy="90" r="3" fill="#ef4444"/>
+            <!-- Row 2: lasting facts stay sharp -->
+            <ellipse cx="250" cy="165" rx="12" ry="9" fill="rgba(37,99,235,0.15)" stroke="#2563eb" stroke-width="1.5"/>
+            <circle cx="250" cy="165" r="3" fill="#2563eb"/>
+            <ellipse cx="360" cy="165" rx="13" ry="10" fill="rgba(37,99,235,0.15)" stroke="#2563eb" stroke-width="1.5"/>
+            <circle cx="360" cy="165" r="3" fill="#2563eb"/>
+            <ellipse cx="475" cy="165" rx="14" ry="10.5" fill="rgba(37,99,235,0.15)" stroke="#2563eb" stroke-width="1.5"/>
+            <circle cx="475" cy="165" r="3" fill="#2563eb"/>
+            <ellipse cx="605" cy="165" rx="15" ry="11" fill="rgba(37,99,235,0.15)" stroke="#2563eb" stroke-width="1.5"/>
+            <circle cx="605" cy="165" r="3" fill="#2563eb"/>
+            <!-- Time axis -->
+            <line x1="215" y1="205" x2="665" y2="205" stroke="#94a3b8" stroke-width="1.5"/>
+            <polygon points="665,200 675,205 665,210" fill="#94a3b8"/>
+            <text x="250" y="224" text-anchor="middle" font-size="11" fill="#64748b">same day</text>
+            <text x="360" y="224" text-anchor="middle" font-size="11" fill="#64748b">1 month</text>
+            <text x="475" y="224" text-anchor="middle" font-size="11" fill="#64748b">6 months</text>
+            <text x="605" y="224" text-anchor="middle" font-size="11" fill="#64748b">1 year since last report</text>
+        </svg>
+        <div class="figure-caption">Illustration: while no new report arrives, each probability cloud widens at a rate learned for its relation. A unit's location blurs within weeks; the command it belongs to and its equipment stay sharp far longer.</div>
+    </div>
+
     <p>
         The harder question is whether that growing uncertainty is <em>honest</em>. It is not enough for a model to be well calibrated on average, because the average hides precisely the cases an analyst most needs to distrust. So we measure calibration <strong>conditional on how stale the evidence is</strong>, from same-day facts through to facts decades old, and ask whether a stated 95% confidence still means 95% at every age. That property is not what current practice measures, and we think that gap is of wider interest than any single model.
     </p>
+
+    <h3 class="sub reveal">Sources conflict</h3>
+
+    <p>
+        Many facts about an entity appear in text, such as reports and articles, as well as in the graph. The two usually agree, but not always: a description can be out of date or deliberately altered. Phase II builds a second probability cloud for each entity from its text and fuses it with the cloud from the graph. When the two agree, the text sharpens the belief. When they disagree, a learned <strong>conflict gate</strong> opens: the belief keeps both possibilities instead of averaging them into a midpoint that neither source supports, and puts its weight back on the graph. The same disagreement signal flags entities whose descriptions have been tampered with.
+    </p>
+
+    <!-- SVG: graph and text beliefs, agreeing vs conflicting -->
+    <div class="figure reveal">
+        <svg viewBox="0 0 700 250" xmlns="http://www.w3.org/2000/svg" style="max-width:700px;">
+            <!-- Left: sources agree -->
+            <rect x="0" y="0" width="330" height="250" rx="12" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1"/>
+            <text x="165" y="30" text-anchor="middle" font-size="14" font-weight="700" fill="#059669">Sources agree</text>
+            <ellipse cx="95" cy="120" rx="42" ry="32" fill="rgba(37,99,235,0.12)" stroke="#2563eb" stroke-width="1.5"/>
+            <ellipse cx="128" cy="112" rx="42" ry="32" fill="rgba(16,185,129,0.12)" stroke="#10b981" stroke-width="1.5"/>
+            <text x="70" y="168" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">graph</text>
+            <text x="150" y="78" text-anchor="middle" font-size="11" font-weight="700" fill="#059669">text</text>
+            <line x1="185" y1="116" x2="232" y2="116" stroke="#94a3b8" stroke-width="1.5"/>
+            <polygon points="232,111 242,116 232,121" fill="#94a3b8"/>
+            <ellipse cx="280" cy="116" rx="24" ry="18" fill="rgba(14,165,233,0.2)" stroke="#0ea5e9" stroke-width="2"/>
+            <circle cx="280" cy="116" r="3" fill="#0ea5e9"/>
+            <text x="280" y="152" text-anchor="middle" font-size="11" font-weight="700" fill="#0284c7">sharper belief</text>
+            <text x="165" y="210" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">Gate stays closed</text>
+            <text x="165" y="228" text-anchor="middle" font-size="11" fill="#64748b">the text sharpens the graph's belief</text>
+
+            <!-- Right: sources conflict -->
+            <rect x="370" y="0" width="330" height="250" rx="12" fill="#fef2f2" stroke="#fecaca" stroke-width="1"/>
+            <text x="535" y="30" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">Sources conflict</text>
+            <ellipse cx="435" cy="95" rx="34" ry="26" fill="rgba(37,99,235,0.12)" stroke="#2563eb" stroke-width="1.5"/>
+            <text x="435" y="99" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">graph</text>
+            <ellipse cx="500" cy="150" rx="32" ry="24" fill="rgba(16,185,129,0.12)" stroke="#10b981" stroke-width="1.5"/>
+            <text x="500" y="154" text-anchor="middle" font-size="11" font-weight="700" fill="#059669">text</text>
+            <text x="500" y="190" text-anchor="middle" font-size="10" font-weight="700" fill="#dc2626">flagged</text>
+            <line x1="545" y1="120" x2="582" y2="120" stroke="#94a3b8" stroke-width="1.5"/>
+            <polygon points="582,115 592,120 582,125" fill="#94a3b8"/>
+            <ellipse cx="640" cy="100" rx="30" ry="23" fill="rgba(37,99,235,0.2)" stroke="#2563eb" stroke-width="2"/>
+            <circle cx="640" cy="100" r="3" fill="#2563eb"/>
+            <ellipse cx="652" cy="152" rx="15" ry="11" fill="rgba(16,185,129,0.06)" stroke="#10b981" stroke-width="1.2" stroke-dasharray="4,3"/>
+            <text x="535" y="210" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">Gate opens</text>
+            <text x="535" y="228" text-anchor="middle" font-size="11" fill="#64748b">both kept, weight back on the graph</text>
+        </svg>
+        <div class="figure-caption">Illustration: when the text and the graph agree, fusing them gives a sharper belief. When they disagree, the conflict gate opens: the belief keeps both possibilities, puts most of its weight on the graph, and the entity is flagged.</div>
+    </div>
+
+    <p>
+        The fusion works as a light layer on top of a trained model. It adds well under 1% to the parameters, leaves the model's rankings unchanged, and scores every entity in under a millisecond.
+    </p>
+
+    <h3 class="sub reveal">New entities arrive</h3>
+
+    <p>
+        Graphs keep growing, and a new unit, vessel or operation often arrives with only a handful of facts. Retraining the whole model for each one is slow. Phase II builds a probability cloud for a new entity directly from the facts that mention it, <strong>without retraining</strong>. Each agreeing fact narrows the cloud, and the stated confidence stays calibrated whether the entity has one fact or five. Each fact is also weighed against the others: a report that contradicts the rest receives little weight, widens the cloud instead of narrowing it, and is flagged for an analyst to check.
+    </p>
+
+    <!-- SVG: a new entity's belief, report by report -->
+    <div class="figure reveal">
+        <svg viewBox="0 0 700 250" xmlns="http://www.w3.org/2000/svg" style="max-width:700px;">
+            <text x="350" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">A new unit's belief, one report at a time</text>
+            <!-- Panel 1: 1 report -->
+            <rect x="10" y="40" width="160" height="200" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+            <text x="90" y="64" text-anchor="middle" font-size="12" font-weight="700" fill="#1e40af">1 report</text>
+            <ellipse cx="90" cy="135" rx="52" ry="40" fill="rgba(37,99,235,0.08)" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <circle cx="84" cy="139" r="4" fill="#2563eb"/>
+            <text x="90" y="222" text-anchor="middle" font-size="11" fill="#64748b">wide: little evidence</text>
+            <!-- Panel 2: 3 reports -->
+            <rect x="183" y="40" width="160" height="200" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+            <text x="263" y="64" text-anchor="middle" font-size="12" font-weight="700" fill="#1e40af">3 reports</text>
+            <ellipse cx="263" cy="135" rx="36" ry="28" fill="rgba(37,99,235,0.12)" stroke="#2563eb" stroke-width="1.5"/>
+            <circle cx="253" cy="129" r="4" fill="#2563eb"/>
+            <circle cx="271" cy="137" r="4" fill="#2563eb"/>
+            <circle cx="261" cy="145" r="4" fill="#2563eb"/>
+            <text x="263" y="222" text-anchor="middle" font-size="11" fill="#64748b">narrower</text>
+            <!-- Panel 3: 5 reports -->
+            <rect x="356" y="40" width="160" height="200" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+            <text x="436" y="64" text-anchor="middle" font-size="12" font-weight="700" fill="#1e40af">5 reports</text>
+            <ellipse cx="436" cy="135" rx="22" ry="17" fill="rgba(37,99,235,0.18)" stroke="#2563eb" stroke-width="2"/>
+            <circle cx="430" cy="130" r="3.5" fill="#2563eb"/>
+            <circle cx="442" cy="131" r="3.5" fill="#2563eb"/>
+            <circle cx="436" cy="139" r="3.5" fill="#2563eb"/>
+            <circle cx="427" cy="141" r="3.5" fill="#2563eb"/>
+            <circle cx="445" cy="140" r="3.5" fill="#2563eb"/>
+            <text x="436" y="222" text-anchor="middle" font-size="11" fill="#64748b">narrowest: confident</text>
+            <!-- Panel 4: 4 reports + 1 contradicting -->
+            <rect x="529" y="40" width="160" height="200" rx="12" fill="#fef2f2" stroke="#fecaca" stroke-width="1"/>
+            <text x="609" y="64" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">4 + 1 contradicting</text>
+            <ellipse cx="600" cy="140" rx="30" ry="23" fill="rgba(37,99,235,0.14)" stroke="#2563eb" stroke-width="1.5"/>
+            <circle cx="593" cy="135" r="3.5" fill="#2563eb"/>
+            <circle cx="606" cy="136" r="3.5" fill="#2563eb"/>
+            <circle cx="598" cy="145" r="3.5" fill="#2563eb"/>
+            <circle cx="609" cy="146" r="3.5" fill="#2563eb"/>
+            <line x1="622" y1="124" x2="654" y2="96" stroke="#ef4444" stroke-width="1.2" stroke-dasharray="3,3"/>
+            <circle cx="658" cy="92" r="5" fill="#ef4444"/>
+            <circle cx="658" cy="92" r="9" fill="none" stroke="#ef4444" stroke-width="1.2"/>
+            <text x="609" y="205" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">low weight, flagged</text>
+            <text x="609" y="222" text-anchor="middle" font-size="11" fill="#64748b">the belief widens again</text>
+        </svg>
+        <div class="figure-caption">Illustration: each agreeing report narrows the new unit's probability cloud. A report that contradicts the others (red) gets little weight, widens the cloud again, and is flagged for an analyst.</div>
+    </div>
 
     </section>
 
@@ -1125,6 +1265,18 @@
             Your browser does not support embedded video.
         </video>
         <div class="figure-caption">The <code>pypicaso</code> package: from configuration to a trained probabilistic model in a handful of lines.</div>
+    </div>
+
+    <p>
+        The Phase II package, <code>pypicaso2</code>, installs the same way. In the clip below it runs in a free Google Colab notebook on a CPU: it installs from PyPI, trains on a small synthetic defence scenario (36 units in three commands, moving between bases through 2025) in about a minute, and then shows all three Phase II capabilities.
+    </p>
+
+    <div class="video-block reveal">
+        <video controls preload="metadata" playsinline poster="videos/phase2-poster.jpg">
+            <source src="videos/phase2-demo.mp4" type="video/mp4">
+            Your browser does not support embedded video.
+        </video>
+        <div class="figure-caption">The <code>pypicaso2</code> package on Colab: unit locations age fastest, a report that describes a different unit opens the conflict gate, and a new unit's belief narrows with each report and widens again when one report contradicts the rest. Training is shown at 5&times; speed.</div>
     </div>
     </section>
 
@@ -1180,14 +1332,14 @@
 
     <div class="pub-list reveal">
         <div class="pub-item">
-            <span class="pub-venue">CIKM 2026 &middot; Accepted</span>
-            <div class="pub-title">PROCS: Uncertainty-Aware Knowledge Graph Embeddings via Conceptual Spaces</div>
+            <span class="pub-venue">CIKM 2026 &middot; Published</span>
+            <div class="pub-title"><a href="https://doi.org/10.1145/3799682.3839959" target="_blank">PROCS: Uncertainty-Aware Knowledge Graph Embeddings via Conceptual Spaces</a></div>
             <p class="pub-authors"><span class="me">Ubaid Azam</span>, Imran Razzak, Steven Schockaert, <span class="me">Shoaib Jameel</span>. The 35th ACM International Conference on Information and Knowledge Management, Rome, 7&ndash;11 November 2026. The core PICASO model: a Bayesian conceptual space with calibrated, intrinsic uncertainty quantification.</p>
         </div>
         <div class="pub-item">
-            <span class="pub-venue">UKAIRS 2026 &middot; Accepted</span>
+            <span class="pub-venue">UKAIRS 2026 &middot; Emerging Research</span>
             <div class="pub-title">Calibrated by Design: Toward Uncertainty-Aware Federated Prompt-Tuning for Trustworthy Low-Resource NLP</div>
-            <p class="pub-authors"><span class="me">Ubaid Azam</span>, <span class="me">Shoaib Jameel</span>. UK AI Research Symposium, Edinburgh, 24&ndash;25 November 2026 (Emerging Research). Brings PICASO's calibration work to federated prompt-tuning.</p>
+            <p class="pub-authors"><span class="me">Ubaid Azam</span>, <span class="me">Shoaib Jameel</span>. UK AI Research Symposium, Edinburgh, 24&ndash;25 November 2026. Brings PICASO's calibration work to federated prompt-tuning.</p>
         </div>
         <div class="pub-item">
             <span class="pub-venue">LREC 2026 &middot; Full Paper</span>
@@ -1214,12 +1366,17 @@
     <!-- ── CTA ── -->
     <div class="cta-section reveal">
         <h2>Stop Working with Static Points.<br>Start Working with Intelligent Probabilities.</h2>
-        <p>PICASO is open-source and pip-installable. Explore the code, run the examples, and see probabilistic knowledge representation in action.</p>
+        <p>PICASO is open-source and pip-installable. Explore the code, run the examples, and see probabilistic knowledge representation in action.<br>Phase II: <code style="white-space:nowrap;">pip install pypicaso2</code></p>
         <div class="cta-actions">
             <a href="https://github.com/ubaidazam/PICASO" class="btn btn-primary" target="_blank">
                 <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
-                View on GitHub
+                Phase I on GitHub
             </a>
+            <a href="https://github.com/ubaidazam/PICASO-II" class="btn btn-outline" target="_blank">
+                <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+                Phase II on GitHub
+            </a>
+            <a href="https://pypi.org/project/pypicaso2/" class="btn btn-outline" target="_blank">Phase II on PyPI</a>
             <a href="#" class="btn btn-outline" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to Top</a>
         </div>
     </div>
@@ -1231,7 +1388,7 @@
 <footer>
     <p><strong>PICASO</strong>: Probabilistic Conceptual Spaces Sensemaking under Uncertainty</p>
     <p style="max-width:720px;margin:0.5rem auto;">This work was supported by the <a href="https://www.turing.ac.uk" target="_blank">Turing&rsquo;s</a> Defence and Security programme through a partnership with the UK government in accordance with the framework agreement between GCHQ &amp; The Alan Turing Institute.</p>
-    <p style="margin-top:0.5rem;">&copy; 2025 Ubaid Azam. Released under open-source licence.</p>
+    <p style="margin-top:0.5rem;">&copy; 2025&ndash;2026 Ubaid Azam. Released under open-source licence.</p>
 </footer>
 
 <!-- ── Scroll Reveal Script ── -->
