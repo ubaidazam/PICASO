@@ -1134,6 +1134,28 @@
         The harder question is whether that growing uncertainty is <em>honest</em>. It is not enough for a model to be well calibrated on average, because the average hides precisely the cases an analyst most needs to distrust. So we measure calibration <strong>conditional on how stale the evidence is</strong>, from same-day facts through to facts decades old, and ask whether a stated 95% confidence still means 95% at every age. That property is not what current practice measures, and we think that gap is of wider interest than any single model.
     </p>
 
+    <p>
+        On ICEWS14 and ICEWS05-15, two benchmarks of world events, the stated confidence holds at every age of the evidence. On both, the model also beats the temporal models TNTComplEx and ATiSE on expected calibration error, Brier score and ROC-AUC.
+    </p>
+
+    <div class="stats-row reveal">
+        <div class="stat-card">
+            <div class="stat-value">93&ndash;98%</div>
+            <div class="stat-label">of true answers inside the 95% region, in every staleness bin</div>
+            <div class="stat-delta">from a day old to over a year old</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-value">36&ndash;48%</div>
+            <div class="stat-label">smaller 95% answer sets than TNTComplEx</div>
+            <div class="stat-delta">ICEWS14 and ICEWS05-15</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-value">95%</div>
+            <div class="stat-label">coverage held on the defence knowledge graph</div>
+            <div class="stat-delta">no retuning</div>
+        </div>
+    </div>
+
     <h3 class="sub reveal">Sources conflict</h3>
 
     <p>
@@ -1180,6 +1202,28 @@
     <p>
         The fusion works as a light layer on top of a trained model. It adds well under 1% to the parameters, leaves the model's rankings unchanged, and scores every entity in under a millisecond.
     </p>
+
+    <p>
+        We tested the gate by replacing parts of entity descriptions with text about other entities, including versions where the other entity&rsquo;s name is swapped for the target&rsquo;s, so the change cannot be caught by the name alone. AUROC measures how well corrupted entities are told apart from clean ones: 1.0 is perfect and 0.5 is guessing.
+    </p>
+
+    <div class="stats-row reveal">
+        <div class="stat-card">
+            <div class="stat-value">0.78&ndash;0.80</div>
+            <div class="stat-label">AUROC on unseen entities, under the hardest attack</div>
+            <div class="stat-delta">FB15k-237 and CoDEx-M</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-value">0</div>
+            <div class="stat-label">MRR lost under text attacks</div>
+            <div class="stat-delta">averaging loses up to 0.094</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-value">0.92&ndash;0.97</div>
+            <div class="stat-label">AUROC flagging injected reports</div>
+            <div class="stat-delta">defence knowledge graph</div>
+        </div>
+    </div>
 
     <h3 class="sub reveal">New entities arrive</h3>
 
@@ -1230,6 +1274,33 @@
             <text x="609" y="222" text-anchor="middle" font-size="11" fill="#64748b">the belief widens again</text>
         </svg>
         <div class="figure-caption">Illustration: each agreeing report narrows the new unit's probability cloud. A report that contradicts the others (red) gets little weight, widens the cloud again, and is flagged for an analyst.</div>
+    </div>
+
+    <p>
+        We tested this on FB15k-237, NELL-995 and a new defence split built from Wikidata, with one, three and five facts per new entity: nine settings in all. The Brier score (lower is better) checks whether the stated probabilities match how often the answers are right.
+    </p>
+
+    <div class="stats-row reveal">
+        <div class="stat-card">
+            <div class="stat-value">&asymp;95%</div>
+            <div class="stat-label">of true answers inside the 95% region</div>
+            <div class="stat-delta">with 1, 3 or 5 facts</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-value">9 of 9</div>
+            <div class="stat-label">settings with the lowest Brier score</div>
+            <div class="stat-delta">vs 5 baselines incl. NBFNet, ULTRA</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-value">87&ndash;93%</div>
+            <div class="stat-label">of planted false facts get the lowest weight</div>
+            <div class="stat-delta">chance: 20%</div>
+        </div>
+    </div>
+
+    <div class="callout reveal">
+        <div class="callout-title">Case Study: The First Battle of Fallujah</div>
+        <p>The battle (2004) was held out of the defence graph and shown to the model one fact at a time. After one fact, the model put the chance that the United States took part at 1%. After three facts it was 24%, and after five, 88%. When a wrong fact was added to four true ones, it received a weight of 0.003, against 0.25 to 0.43 for each true fact, and the answers held.</p>
     </div>
 
     </section>
